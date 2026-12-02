@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi-jQuery Widgets</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f4f6fa;padding:25px}.wrap{max-width:900px;margin:auto;background:white;padding:25px;border-radius:12px}
+    .widget{padding:18px;margin:12px 0;border:1px solid #d8dfeb;border-radius:8px}.widget.active{background:#e8f2ff;border-color:#2459a6}
+    button{padding:9px 12px;cursor:pointer}.slide{display:none;padding:20px;background:#f1f5f9;margin:8px 0}
+    #notice-modal{display:none;position:fixed;inset:0;background:#0008;align-items:center;justify-content:center}
+    #notice-modal .dialog{background:white;padding:25px;border-radius:10px;max-width:350px}
+    .tooltip-target{border-bottom:1px dotted;cursor:help}
+  </style>
+  <!-- Load two separate jQuery versions. -->
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+  <script>
+    // Save the first version under a private alias, then release the global $.
+    var jQ1 = jQuery.noConflict(true);
+  </script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+    // Save the second version as jQ2 as well, leaving both aliases available.
+    var jQ2 = jQuery.noConflict(true);
+  </script>
+  <script src="multi-jquery-widgets.js" defer></script>
+</head>
+<body><main class="wrap">
+  <header><h1>Dashboard Widgets</h1><p>Both jQuery versions are available without conflicting over the $ variable.</p></header>
+  <section class="widget" id="carousel-widget">
+    <h2>Carousel <span class="tooltip-target" title="Slides rotate automatically every three seconds.">ⓘ</span></h2>
+    <div class="slide">Slide 1 — Platform Updates</div><div class="slide">Slide 2 — New Courses</div><div class="slide">Slide 3 — Upcoming Events</div>
+    <button id="previous-slide">Previous</button><button id="next-slide">Next</button>
+  </section>
+  <section class="widget" id="notification-widget">
+    <h2>Notifications <span class="tooltip-target" title="Open the notification modal.">ⓘ</span></h2>
+    <button id="open-modal">Show Notification</button>
+  </section>
+  <section class="widget" id="progress-widget">
+    <h2>Learning Progress <span class="tooltip-target" title="Track your current learning activity.">ⓘ</span></h2>
+    <p>You have completed 3 of 5 modules.</p>
+  </section>
+  <section class="widget" id="help-widget">
+    <h2>Help Center <span class="tooltip-target" title="Contact support if you need assistance.">ⓘ</span></h2>
+    <p>Support is available Monday to Friday.</p>
+  </section>
+  <section class="widget" id="profile-widget"><h2>Profile</h2><p>Manage your learner profile.</p></section>
+</main>
+<div id="notice-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="dialog"><h2 id="modal-title">Dashboard Notification</h2><p>Your dashboard is up to date.</p><button id="close-modal">Close</button></div>
+</div>
+</body></html>

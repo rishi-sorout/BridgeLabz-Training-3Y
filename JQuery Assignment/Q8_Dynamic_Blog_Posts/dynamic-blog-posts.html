@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Blog Posts</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f4f6fa;padding:25px}.wrap{max-width:900px;margin:auto;background:white;padding:25px;border-radius:12px}
+    .post{padding:16px;margin:12px 0;border:1px solid #dce2eb;border-radius:8px}.post.featured{background:#fff4cf;border-color:#d8a000}
+    .tag{display:inline-block;background:#e3efff;color:#174b91;padding:4px 8px;margin:4px;border-radius:12px;font-size:.85rem}
+    button{padding:9px 12px;margin:4px;cursor:pointer}
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="dynamic-blog-posts.js" defer></script>
+</head>
+<body><main class="wrap">
+  <header><h1>Blog Administration</h1><p>Manage the latest articles.</p></header>
+  <section aria-label="Post controls">
+    <button id="add-post">Add New Post</button>
+    <button id="prepend-featured">Prepend Featured Post</button>
+    <button id="remove-last">Remove Last Post</button>
+    <button id="add-tag">Add Tag to First Post</button>
+    <button id="highlight-keywords">Highlight JavaScript Posts</button>
+  </section>
+  <section id="post-list" aria-label="Blog posts">
+    <article class="post"><h2>Getting Started with JavaScript</h2><p>Learn variables, functions, and events in JavaScript.</p></article>
+    <article class="post"><h2>Responsive Web Design</h2><p>Build layouts that work on every screen size.</p></article>
+    <article class="post"><h2>jQuery DOM Essentials</h2><p>Use selectors and events to update web pages.</p></article>
+    <article class="post"><h2>JavaScript Array Methods</h2><p>Explore map, filter, and reduce with examples.</p></article>
+    <article class="post"><h2>Accessible HTML Forms</h2><p>Create usable forms with semantic HTML.</p></article>
+  </section>
+</main></body></html>

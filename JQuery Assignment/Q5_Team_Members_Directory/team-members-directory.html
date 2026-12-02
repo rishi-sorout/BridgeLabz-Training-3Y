@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Members Directory</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f4f6fa;padding:25px}.wrap{max-width:900px;margin:auto}
+    .department{background:white;padding:18px;margin:15px 0;border-radius:10px}.team{display:flex;flex-wrap:wrap;gap:12px}
+    .employee{border:1px solid #d5dce7;padding:12px;border-radius:8px;min-width:145px}.employee.manager{background:#e8f1ff;cursor:pointer}
+    .employee.report-highlight,.employee.random-highlight{background:#fff0b8;border-color:#d59a00}
+    .contact{display:none;color:#2459a6;font-size:.9rem}.controls{margin:12px 0}
+    button{padding:8px 12px;cursor:pointer}
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="team-members-directory.js" defer></script>
+</head>
+<body><main class="wrap">
+  <header><h1>Team Members Directory</h1><p>Click a manager to see their direct reports. Hover over a member for contact details.</p></header>
+  <section class="department">
+    <h2 class="department-title">Engineering</h2>
+    <div class="team">
+      <article class="employee manager" data-manager="anita"><strong>Anita — Manager</strong><p class="contact">anita@example.com</p></article>
+      <article class="employee" data-manager-id="anita"><strong>Rahul — Developer</strong><p class="contact">rahul@example.com</p></article>
+      <article class="employee" data-manager-id="anita"><strong>Meera — Tester</strong><p class="contact">meera@example.com</p></article>
+      <article class="employee" data-manager-id="anita"><strong>Dev — Designer</strong><p class="contact">dev@example.com</p></article>
+    </div>
+  </section>
+  <section class="department">
+    <h2 class="department-title">Marketing</h2>
+    <div class="team">
+      <article class="employee manager" data-manager="karan"><strong>Karan — Manager</strong><p class="contact">karan@example.com</p></article>
+      <article class="employee" data-manager-id="karan"><strong>Sana — Content</strong><p class="contact">sana@example.com</p></article>
+      <article class="employee" data-manager-id="karan"><strong>Arjun — SEO</strong><p class="contact">arjun@example.com</p></article>
+    </div>
+  </section>
+  <section class="controls">
+    <button id="random-employee">Select Random Employee</button>
+    <button id="collapse-team">Collapse Team</button>
+    <button id="expand-team">Expand Team</button>
+  </section>
+</main></body></html>

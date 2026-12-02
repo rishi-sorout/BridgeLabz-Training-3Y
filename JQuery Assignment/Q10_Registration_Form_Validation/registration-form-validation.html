@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form Validation</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f4f6fa;padding:25px}.form-card{max-width:550px;margin:auto;background:white;padding:25px;border-radius:12px}
+    label{display:block;margin:14px 0 5px}input{width:100%;padding:11px;box-sizing:border-box;border:1px solid #bfc8d5;border-radius:6px}
+    button{margin-top:18px;padding:11px 18px;background:#2459a6;color:white;border:0;border-radius:6px;cursor:pointer}
+    #message{margin-top:15px} .hint{color:#64748b;font-size:.85rem}
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="registration-form-validation.js" defer></script>
+</head>
+<body><main class="form-card">
+  <header><h1>Create an Account</h1><p>Complete all fields to register.</p></header>
+  <form id="registration-form" novalidate>
+    <label for="name">Full Name</label><input id="name" name="name" type="text" autocomplete="name">
+    <label for="email">Email Address</label><input id="email" name="email" type="email" autocomplete="email">
+    <label for="password">Password</label><input id="password" name="password" type="password" autocomplete="new-password">
+    <p class="hint">Password must contain at least 8 characters.</p>
+    <button type="submit">Register</button>
+  </form>
+  <p id="message" role="status" aria-live="polite"></p>
+  <footer><small>Demo validation only — connect a server for real account creation and email uniqueness checks.</small></footer>
+</main></body></html>

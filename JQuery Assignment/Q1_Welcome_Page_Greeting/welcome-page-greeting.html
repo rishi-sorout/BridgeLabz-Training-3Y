@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome Page Greeting</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:0;padding:30px;background:#f3f6fb;color:#243047}
+    main{max-width:850px;margin:auto;background:white;padding:28px;border-radius:12px}
+    .welcome{padding:22px;background:#e8f2ff;border-radius:8px;margin:18px 0}
+    button{padding:10px 15px;margin:5px;border:0;border-radius:6px;background:#2459a6;color:white;cursor:pointer}
+    #greeting{cursor:pointer;color:#174b91}
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="welcome-page-greeting.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>Welcome to LearnHub</h1></header>
+    <section class="welcome">
+      <h2 id="greeting" title="Click the greeting">Welcome!</h2>
+      <p id="welcome-message">We are glad you are here. Explore, learn, and grow with us.</p>
+    </section>
+    <section aria-label="Greeting controls">
+      <button id="change-greeting">Change Greeting</button>
+      <button id="toggle-message">Hide Welcome Message</button>
+    </section>
+    <footer><p>LearnHub — keep moving forward.</p></footer>
+  </main>
+</body>
+</html>

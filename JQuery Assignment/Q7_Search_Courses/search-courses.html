@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Courses</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f4f6fa;padding:25px}.wrap{max-width:850px;margin:auto;background:white;padding:25px;border-radius:12px}
+    input{padding:11px;width:min(100%,450px);box-sizing:border-box}.course{padding:14px;border-bottom:1px solid #ddd}
+    .match{background:#fff0a8;font-weight:bold}#count{color:#2459a6}
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="search-courses.js" defer></script>
+</head>
+<body><main class="wrap">
+  <header><h1>Explore Courses</h1><p>Search by course name or topic.</p></header>
+  <label for="course-search">Search courses</label><br>
+  <input id="course-search" type="search" placeholder="Try Java, HTML, Python...">
+  <p id="count" aria-live="polite">5 courses found</p>
+  <section id="course-list" aria-label="Available courses">
+    <article class="course"><h2>Java Programming</h2><p>Learn object-oriented programming and Java fundamentals.</p></article>
+    <article class="course"><h2>HTML and CSS</h2><p>Build accessible and responsive web pages.</p></article>
+    <article class="course"><h2>Python for Beginners</h2><p>Start coding with Python basics and practice.</p></article>
+    <article class="course"><h2>React Development</h2><p>Create interactive user interfaces with React.</p></article>
+    <article class="course"><h2>Data Structures and Algorithms</h2><p>Practice arrays, linked lists, trees, and graphs.</p></article>
+  </section>
+</main></body></html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Subscription Panel</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f4f6fa;padding:25px}.panel{max-width:800px;margin:auto;background:white;padding:25px;border-radius:12px}
+    li{padding:9px;border-bottom:1px solid #eee}.topic-actions{float:right}button{padding:7px 10px;margin:3px;cursor:pointer}
+    #status{padding:12px;margin-top:15px;background:#e5f7ed;color:#17623c;display:none}
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="event-subscription-panel.js" defer></script>
+</head>
+<body><main class="panel">
+  <header><h1>Event Subscription Panel</h1><p>Manage the topics you want to receive notifications about.</p></header>
+  <section>
+    <p>Notification status: <strong id="notification-status">Disabled</strong></p>
+    <button id="subscribe">Subscribe</button><button id="unsubscribe">Unsubscribe</button>
+  </section>
+  <section><h2>Subscription topics</h2>
+    <ul id="topic-list">
+      <li><span>Product Updates</span> <span class="topic-actions"><button class="remove-topic">Remove</button></span></li>
+      <li><span>Learning Tips</span> <span class="topic-actions"><button class="remove-topic">Remove</button></span></li>
+      <li><span>New Courses</span> <span class="topic-actions"><button class="remove-topic">Remove</button></span></li>
+      <li><span>Webinars</span> <span class="topic-actions"><button class="remove-topic">Remove</button></span></li>
+      <li><span>Community News</span> <span class="topic-actions"><button class="remove-topic">Remove</button></span></li>
+    </ul>
+    <label for="new-topic">New topic:</label>
+    <input id="new-topic" type="text" placeholder="Enter topic name">
+    <button id="add-topic">Add Topic</button>
+  </section>
+  <p id="status" role="status" aria-live="polite"></p>
+</main></body></html>

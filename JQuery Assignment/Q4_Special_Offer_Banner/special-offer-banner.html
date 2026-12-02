@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Special Offer Banners</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f4f6fa;padding:25px}.wrap{max-width:850px;margin:auto}
+    .banner{padding:25px;margin:12px 0;border-radius:10px;color:#17324d;background:#d9efff}
+    .banner:nth-child(even){background:#fce7d8}.controls button{margin:4px;padding:9px 12px;cursor:pointer}
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="special-offer-banner.js" defer></script>
+</head>
+<body><main class="wrap">
+  <header><h1>Special Offers</h1><p>Use the controls to manage the promotional banners.</p></header>
+  <section id="banners">
+    <article class="banner"><h2>Offer 1: New Learner Deal</h2><p>Get 20% off your first course.</p></article>
+    <article class="banner"><h2>Offer 2: Weekend Sale</h2><p>Save on selected learning bundles.</p></article>
+    <article class="banner"><h2>Offer 3: Team Plan</h2><p>Special pricing for groups of five or more.</p></article>
+    <article class="banner"><h2>Offer 4: Annual Membership</h2><p>Join for a year and unlock premium content.</p></article>
+    <article class="banner"><h2>Offer 5: Referral Reward</h2><p>Invite a friend and earn learning credits.</p></article>
+  </section>
+  <section class="controls" aria-label="Banner controls">
+    <button id="hide">Hide First</button><button id="show">Show All</button>
+    <button id="slide-up">Slide Up</button><button id="slide-down">Slide Down</button>
+    <button id="fade-out">Fade Out</button><button id="fade-in">Fade In</button>
+  </section>
+</main></body></html>

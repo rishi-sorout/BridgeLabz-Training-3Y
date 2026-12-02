@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive FAQ</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f4f6fa;padding:25px}.container{max-width:800px;margin:auto;background:white;padding:25px;border-radius:12px}
+    .faq-item{border-bottom:1px solid #ddd;padding:14px}.question{cursor:pointer;color:#263b59}.answer{display:none;padding:10px;background:#f3f7fc}
+    .answer input{padding:8px;width:min(95%,350px)} .question.active{color:#087c72}
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="interactive-faq.js" defer></script>
+</head>
+<body><main class="container">
+  <header><h1>Frequently Asked Questions</h1></header>
+  <section class="faq-list">
+    <article class="faq-item"><h2 class="question">How do I create an account?</h2><div class="answer"><p>Click Sign Up and complete the registration form.</p><label>Your email: <input type="email" placeholder="name@example.com"></label></div></article>
+    <article class="faq-item"><h2 class="question">Can I change my password?</h2><div class="answer"><p>Yes. Open Account Settings and choose Change Password.</p><label>New password: <input type="password" placeholder="Enter a new password"></label></div></article>
+    <article class="faq-item"><h2 class="question">Are courses self-paced?</h2><div class="answer"><p>Most courses allow you to learn at your own pace.</p></div></article>
+    <article class="faq-item"><h2 class="question">Do I receive a certificate?</h2><div class="answer"><p>Eligible courses provide a completion certificate.</p></div></article>
+    <article class="faq-item"><h2 class="question">How can I contact support?</h2><div class="answer"><p>Use the Contact Support link in the website footer.</p></div></article>
+  </section>
+  <footer><p>Still have questions? Contact our support team.</p></footer>
+</main></body></html>

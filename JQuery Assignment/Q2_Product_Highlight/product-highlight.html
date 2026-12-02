@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Highlight</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f5f7fa;padding:25px;color:#263247}
+    main{max-width:1000px;margin:auto} .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+    .product{background:white;padding:18px;border:2px solid #e1e6ee;border-radius:10px;cursor:pointer}
+    .product.highlight{background:#fff2cc;border-color:#e0a500}
+    .product[data-discount="true"]{border-left:6px solid #159957}
+    .details{display:none;color:#52647d;font-size:.9rem}.favorite{float:right;border:0;background:none;font-size:1.4rem;cursor:pointer}
+    .favorite.selected{color:#d21d4b} button{padding:8px 12px;cursor:pointer}
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="product-highlight.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>Featured Products</h1><p>Select a product to highlight it. Hover to view details.</p></header>
+    <section class="products" aria-label="Product list">
+      <article class="product" data-discount="true" data-stock="in">
+        <button class="favorite" aria-label="Favorite Wireless Headphones">♡</button><h2>Wireless Headphones</h2><p>$59.99 <del>$79.99</del></p><p class="details">Bluetooth 5.3, 30-hour battery, noise reduction.</p>
+      </article>
+      <article class="product" data-discount="false" data-stock="in">
+        <button class="favorite" aria-label="Favorite Smart Watch">♡</button><h2>Smart Watch</h2><p>$89.00</p><p class="details">Fitness tracking, notifications, water resistant.</p>
+      </article>
+      <article class="product" data-discount="true" data-stock="out">
+        <button class="favorite" aria-label="Favorite Gaming Mouse">♡</button><h2>Gaming Mouse</h2><p>$24.50 <del>$34.50</del></p><p class="details">Adjustable DPI and six programmable buttons.</p>
+      </article>
+      <article class="product" data-discount="false" data-stock="in">
+        <button class="favorite" aria-label="Favorite Keyboard">♡</button><h2>Mechanical Keyboard</h2><p>$74.00</p><p class="details">Compact layout with tactile mechanical switches.</p>
+      </article>
+      <article class="product" data-discount="true" data-stock="in">
+        <button class="favorite" aria-label="Favorite USB Hub">♡</button><h2>USB-C Hub</h2><p>$19.99 <del>$29.99</del></p><p class="details">Seven ports for connecting your devices.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
