@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Status Dashboard</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:800px;margin:35px auto;padding:0 18px;color:#243047}
+    .employee{display:flex;justify-content:space-between;align-items:center;padding:14px;margin:10px 0;background:#f1f5fb;border-radius:8px}
+    .status{font-weight:bold}.active{color:#168344}.inactive{color:#c22}
+    button{padding:8px 13px;cursor:pointer}#message{color:#c22}
+  </style>
+  <script src="Employee_Status_Dashboard.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Employee Status Dashboard</h1>
+    <p id="message" role="alert"></p>
+    <section id="employees" aria-live="polite">Loading employees...</section>
+  </main>
+</body>
+</html>

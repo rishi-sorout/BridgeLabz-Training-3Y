@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Registration</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f5f7fb;color:#243047}
+    main{max-width:500px;margin:40px auto;padding:25px;background:white;border-radius:12px;box-shadow:0 3px 15px #0001}
+    label{display:block;margin-top:14px}input{box-sizing:border-box;width:100%;padding:11px;margin-top:6px;border:1px solid #aab4c3;border-radius:6px}
+    button{margin-top:18px;padding:11px 18px;background:#2457c5;color:white;border:0;border-radius:6px;cursor:pointer}
+    #message{margin-top:14px}
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="User_Registration_Duplicate_Check.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Create Account</h1>
+    <form id="registrationForm">
+      <label for="name">Full name</label><input id="name" required>
+      <label for="email">Email address</label><input id="email" type="email" required>
+      <label for="password">Password</label><input id="password" type="password" minlength="8" required>
+      <button type="submit">Register</button>
+    </form>
+    <p id="message" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

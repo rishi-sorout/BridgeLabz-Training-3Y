@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Live Search</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:1000px;margin:35px auto;padding:0 18px;background:#f5f7fb;color:#243047}
+    input{width:100%;max-width:520px;padding:12px;border:1px solid #aab4c3;border-radius:7px}
+    #results{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:20px}
+    .product{background:white;padding:14px;border-radius:10px;box-shadow:0 3px 12px #0001}
+    .product img{width:100%;height:140px;object-fit:cover;border-radius:7px}
+    #loading{color:#2457c5}
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Product_Live_Search.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Product Live Search</h1>
+    <label for="search">Search products</label><br><br>
+    <input id="search" type="search" placeholder="Type a product name...">
+    <p id="loading" role="status" hidden>Loading products...</p>
+    <section id="results" aria-live="polite"></section>
+  </main>
+</body>
+</html>

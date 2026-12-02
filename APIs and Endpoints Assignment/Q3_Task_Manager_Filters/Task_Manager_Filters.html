@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager with Filters</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:850px;margin:35px auto;padding:0 18px;color:#243047}
+    select{padding:9px;margin:8px 0}.task{padding:13px;margin:9px 0;background:#f2f5fa;border-radius:7px}
+    .completed{text-decoration:line-through;color:#758094}.priority{font-size:13px;font-weight:bold;text-transform:uppercase}
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Task_Manager_Filters.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Task Manager</h1>
+    <label for="filter">Filter tasks</label>
+    <select id="filter">
+      <option value="all">All Tasks</option>
+      <option value="low">Low Priority</option>
+      <option value="medium">Medium Priority</option>
+      <option value="high">High Priority</option>
+      <option value="completed">Completed</option>
+    </select>
+    <p id="message" role="status"></p>
+    <section id="tasks">Loading tasks...</section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi-API Dashboard</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:900px;margin:40px auto;padding:0 18px;background:#f5f7fb;color:#243047}
+    #dashboard{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+    .card{background:white;padding:22px;border-radius:10px;box-shadow:0 3px 12px #0001}
+    .value{font-size:32px;font-weight:bold}.skeleton{height:34px;background:linear-gradient(90deg,#eee,#ddd,#eee);border-radius:5px}
+    #warning{color:#b45309}
+  </style>
+  <script src="Multi_API_Dashboard.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Store Dashboard</h1>
+    <p id="warning" role="alert"></p>
+    <section id="dashboard" aria-live="polite">
+      <article class="card"><h2>Total Users</h2><div class="skeleton"></div></article>
+      <article class="card"><h2>Total Orders</h2><div class="skeleton"></div></article>
+      <article class="card"><h2>Total Products</h2><div class="skeleton"></div></article>
+    </section>
+  </main>
+</body>
+</html>
